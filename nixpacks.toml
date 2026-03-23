@@ -1,8 +1,0 @@
-[phases.setup]
-nixPkgs = ["python310", "ffmpeg"]
-
-[phases.install]
-cmds = ["pip install -r requirements.txt"]
-
-[start]
-cmd = "python video_generator_app.py"
